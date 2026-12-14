@@ -1,7 +1,7 @@
 # VK1HF's Homebrew tap
 
 ```bash
-brew install vk1hf/tap/<name>
+brew install --cask vk1hf/tap/<name>
 ```
 
 | Name | What it does |
